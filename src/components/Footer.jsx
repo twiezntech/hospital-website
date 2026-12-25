@@ -10,6 +10,7 @@ import {
     FiChevronRight,
 } from "react-icons/fi";
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Footer() {
     return (
@@ -205,9 +206,23 @@ export default function Footer() {
 
             {/* COPYRIGHT */}
             <div className="relative border-t mt-12 py-6 bg-white/70 backdrop-blur-sm">
-                <p className="text-center text-gray-600 text-sm">
-                    © {new Date().getFullYear()} QuickHomeDoctor — All Rights Reserved.
-                </p>
+                <div className="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-center sm:justify-between gap-4 text-center">
+                    <p className="text-gray-600 text-sm">
+                        © {new Date().getFullYear()} QuickHomeDoctor — All Rights Reserved.
+                    </p>
+
+                    {/* TWIEZN BRANDING */}
+                    <p className="flex items-center gap-2 text-gray-600 text-sm">
+                        <span>Created by</span>
+                        <Image
+                            src="/twiezn-logo.png"
+                            alt="Twiezn"
+                            width={368}
+                            height={111}
+                            className="h-7 w-auto"
+                        />
+                    </p>
+                </div>
             </div>
         </footer>
     );
